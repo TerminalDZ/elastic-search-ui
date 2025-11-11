@@ -1,0 +1,17 @@
+# Node / React artifacts
+/elastic-search-ui/node_modules/
+/elastic-search-ui/build/
+/elastic-search-ui/.cache/
+
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+
+# Environment files (store credentials locally only)
+/elastic-search-ui/.env
+/elastic-search-ui/.env.local
+/elastic-search-ui/.env.development.local
+/elastic-search-ui/.env.test.local
+/elastic-search-ui/.env.production.local
+
